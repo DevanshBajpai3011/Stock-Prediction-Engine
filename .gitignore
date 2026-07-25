@@ -1,0 +1,6 @@
+text
+tf-env/
+__pycache__/
+*.csv
+*.png
+*.DS_Store
